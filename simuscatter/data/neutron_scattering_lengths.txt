@@ -1,0 +1,20 @@
+# SimuSANS atomic neutron data (external reference file)
+# Format: atomic_number / element_or_isotope / bound_coherent_scattering_length_fm
+# Source: NIST Center for Neutron Research, Neutron Scattering Lengths and Cross Sections
+# https://www.ncnr.nist.gov/resources/n-lengths/list.html
+# Natural-abundance elemental averages except D (= 2H).
+# IMPORTANT: these are SIGNED lengths (fm), NOT coherent/incoherent cross sections.
+# Add any other elements/isotopes needed for your simulations here.
+#
+1 / H / -3.7390
+1 / D / 6.671
+6 / C / 6.6460
+7 / N / 9.36
+8 / O / 5.803
+9 / F / 5.654
+14 / Si / 4.1491
+15 / P / 5.13
+16 / S / 2.847
+17 / Cl / 9.5770
+35 / Br / 6.795
+53 / I / 5.28

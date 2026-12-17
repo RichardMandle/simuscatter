@@ -1,0 +1,16 @@
+# Fallback SAXS widths. Elemental Z / symbol / Gaussian sigma in pm.
+# Low-q curvature of neutral-atom IT92 factors (Gemmi 0.7.5).
+# sigma_pm = 100 * sqrt(sum(a_i b_i)/(8 pi^2 (sum(a_i)+c))).
+# D and H share an electronic form factor. See README for the approximation.
+1 / H / 45.600467
+1 / D / 45.600467
+6 / C / 46.889225
+7 / N / 40.389874
+8 / O / 36.151207
+9 / F / 32.469971
+14 / Si / 46.670077
+15 / P / 43.907447
+16 / S / 41.273342
+17 / Cl / 38.886775
+35 / Br / 32.437190
+53 / I / 32.991983

@@ -1,0 +1,8 @@
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+mdtraj>=1.10
+numba>=0.59
+pyFFTW>=0.13
+tqdm>=4.65
+psutil>=5.9
