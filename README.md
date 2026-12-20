@@ -12,8 +12,8 @@ It keeps the original SimuSAXS and SimuSANS commands, with one set of routines f
 Here is some example data:
 |SAXS| SANS|
 |--- | --- |
-|<img width="1550" height="1350" alt="_saxs_xy_log" src="https://github.com/user-attachments/assets/327553ff-c976-48af-975d-bd4a1a31de28" />|
-<img width="1550" height="1350" alt="_sans_xy_log" src="https://github.com/user-attachments/assets/3ed2f873-5d0a-4eaf-8e5c-8a6082d5be82" />|
+|<img width="775" height="675" alt="_saxs_xy_log" src="https://github.com/user-attachments/assets/327553ff-c976-48af-975d-bd4a1a31de28" />|
+<img width="775" height="675" alt="_sans_xy_log" src="https://github.com/user-attachments/assets/3ed2f873-5d0a-4eaf-8e5c-8a6082d5be82" />|
 
 ## Run the included example
 
