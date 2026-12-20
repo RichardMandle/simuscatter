@@ -9,6 +9,12 @@ SimuScatter builds on the earlier tool, _simusaxs_. SimuScatter introducdes the 
 
 It keeps the original SimuSAXS and SimuSANS commands, with one set of routines for trajectory preparation, Fourier transforms, detector geometry, integration and output.
 
+Here is some example data:
+|SAXS| SANS|
+|--- | --- |
+|<img width="1550" height="1350" alt="_saxs_xy_log" src="https://github.com/user-attachments/assets/327553ff-c976-48af-975d-bd4a1a31de28" />|
+<img width="1550" height="1350" alt="_sans_xy_log" src="https://github.com/user-attachments/assets/3ed2f873-5d0a-4eaf-8e5c-8a6082d5be82" />|
+
 ## Run the included example
 
 Download the whole folder. From the directory containing `simuscatter.py`, use a Python environment with the packages in `requirements.txt`. The example has six layers separated by 2.8 nm. The sites are fictitious, so just use it to check the software is working.
